@@ -1,0 +1,23 @@
+{
+  "config": {
+    "board_name": "General",
+    "max_messages": 200
+  },
+  "messages": [
+    {
+      "msg_id": 1757733180,
+      "author": "admin",
+      "to": "All",
+      "subject": "Welcome to The Atascii Arcade",
+      "timestamp": "2025-09-12 23:13:00",
+      "body": [
+        "Hey there",
+        "Welcome to the Atascii Arcade",
+        "",
+        "I hope you enjoy the new system.",
+        "",
+        "Russ"
+      ]
+    }
+  ]
+}

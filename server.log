@@ -1,0 +1,1018 @@
+--- ATASCII Arcade Server Log ---
+[2025-09-14 03:01:18] SYSTEM: File storage directory 'BBS_FILES' is ready.
+[2025-09-14 03:01:18] SYSTEM: Database setup complete.
+[2025-09-14 03:01:18] SECURITY: SSH host key 'ssh_host_key' not found. Generating new key...
+[2025-09-14 03:01:18] SECURITY: New SSH host key generated and saved.
+[2025-09-14 03:01:19] SYSTEM: Telnet server is live on 0.0.0.0:1983...
+[2025-09-14 03:01:19] SYSTEM: SSH server is live on 0.0.0.0:2222...
+[2025-09-14 03:01:19] SYSTEM: FujiNet Telnet server is live on 0.0.0.0:6502...
+[2025-09-14 03:01:36] CONNECTION: New connection from 99.251.100.100
+[2025-09-14 03:06:59] SYSTEM: File storage directory 'BBS_FILES' is ready.
+[2025-09-14 03:06:59] SYSTEM: Database setup complete.
+[2025-09-14 03:06:59] SECURITY: Existing SSH host key found.
+[2025-09-14 03:07:00] SYSTEM: Telnet server is live on 0.0.0.0:1983...
+[2025-09-14 03:07:00] SYSTEM: SSH server is live on 0.0.0.0:2222...
+[2025-09-14 03:07:00] SYSTEM: FujiNet Telnet server is live on 0.0.0.0:6502...
+[2025-09-14 03:07:11] CONNECTION: New connection from 99.251.100.100
+[2025-09-14 03:14:54] SYSTEM: Database setup complete.
+[2025-09-14 03:14:54] SECURITY: Existing SSH host key found.
+[2025-09-14 03:14:55] SYSTEM: Telnet server live on port 1983
+[2025-09-14 03:14:55] SYSTEM: SSH server live on port 2222
+[2025-09-14 03:14:55] SYSTEM: FujiNet server live on port 6502
+[2025-09-14 03:15:06] CONNECTION: New connection from 99.251.100.100
+[2025-09-14 03:16:44] SYSTEM: Database setup complete.
+[2025-09-14 03:16:44] SECURITY: Existing SSH host key found.
+[2025-09-14 03:16:44] SYSTEM: Telnet server live on port 1983
+[2025-09-14 03:16:44] SYSTEM: SSH server live on port 2222
+[2025-09-14 03:16:44] SYSTEM: FujiNet server live on port 6502
+[2025-09-14 03:16:55] CONNECTION: New connection from 99.251.100.100
+[2025-09-14 11:18:28] SYSTEM: Database setup complete.
+[2025-09-14 11:18:28] SECURITY: Existing SSH host key found.
+[2025-09-14 11:18:28] SYSTEM: Telnet server live on port 1983
+[2025-09-14 11:18:28] SYSTEM: SSH server live on port 2222
+[2025-09-14 11:18:28] SYSTEM: FujiNet server live on port 6502
+[2025-09-14 11:18:37] CONNECTION: New connection from 99.251.100.100
+[2025-09-14 21:48:49] SECURITY: Existing SSH host key found.
+[2025-09-14 21:49:49] SECURITY: Existing SSH host key found.
+[2025-09-14 21:56:19] SECURITY: Existing SSH host key found.
+[2025-09-14 21:56:19] SYSTEM: Database setup complete.
+[2025-09-14 21:56:20] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-14 21:56:20] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-14 21:56:20] SSH serving on ('0.0.0.0', 2222)
+[2025-09-14 22:03:18] SECURITY: Existing SSH host key found.
+[2025-09-14 22:03:18] SYSTEM: Database setup complete.
+[2025-09-14 22:03:18] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-14 22:03:18] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-14 22:03:18] SSH serving on ('0.0.0.0', 2222)
+[2025-09-14 22:05:20] SECURITY: Existing SSH host key found.
+[2025-09-14 22:05:20] SYSTEM: Database setup complete.
+[2025-09-14 22:05:21] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-14 22:05:21] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-14 22:05:21] SSH serving on ('0.0.0.0', 2222)
+[2025-09-14 22:05:40] CONNECTION: New connection from 99.251.100.100
+[2025-09-14 22:07:10] USER: admin logged in from 99.251.100.100.
+[2025-09-14 22:07:10] USER: admin disconnected.
+[2025-09-14 22:07:15] CONNECTION: New connection from 99.251.100.100
+[2025-09-14 22:07:36] USER: admin logged in from 99.251.100.100.
+[2025-09-14 22:07:36] USER: admin disconnected.
+[2025-09-14 22:54:24] SECURITY: Existing SSH host key found.
+[2025-09-14 22:54:24] SYSTEM: Database setup complete.
+[2025-09-14 22:54:25] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-14 22:54:25] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-14 22:54:25] SSH serving on ('0.0.0.0', 2222)
+[2025-09-14 22:55:51] SECURITY: Existing SSH host key found.
+[2025-09-14 22:55:51] SYSTEM: Database setup complete.
+[2025-09-14 22:55:52] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-14 22:55:52] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-14 22:55:52] SSH serving on ('0.0.0.0', 2222)
+[2025-09-14 22:56:11] SECURITY: Existing SSH host key found.
+[2025-09-14 22:56:11] SYSTEM: Database setup complete.
+[2025-09-14 22:56:12] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-14 22:56:12] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-14 22:56:12] SSH serving on ('0.0.0.0', 2222)
+[2025-09-14 23:38:24] CONNECTION: New connection from 99.250.52.30
+[2025-09-14 23:39:17] USER: admin logged in from 99.250.52.30.
+[2025-09-14 23:39:17] USER: admin disconnected.
+[2025-09-15 00:46:41] SECURITY: Existing SSH host key found.
+[2025-09-15 00:46:41] SYSTEM: Database setup complete.
+[2025-09-15 00:46:41] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 00:46:41] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 00:46:41] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 00:53:08] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 00:53:46] USER: admin logged in from 99.251.100.100.
+[2025-09-15 00:53:46] USER: admin disconnected.
+[2025-09-15 06:14:15] SECURITY: Existing SSH host key found.
+[2025-09-15 06:14:15] SYSTEM: Database setup complete.
+[2025-09-15 06:14:15] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 06:14:15] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 06:14:15] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 06:32:59] SYSTEM: File storage directory 'BBS_FILES' is ready.
+[2025-09-15 06:32:59] SYSTEM: Database setup complete.
+[2025-09-15 06:32:59] SECURITY: Existing SSH host key found.
+[2025-09-15 06:33:00] SYSTEM: Telnet server is live on 0.0.0.0:1983...
+[2025-09-15 06:33:00] SYSTEM: SSH server is live on 0.0.0.0:2222...
+[2025-09-15 06:33:00] SYSTEM: FujiNet Telnet server is live on 0.0.0.0:6502...
+[2025-09-15 06:34:51] SYSTEM: Database setup complete.
+[2025-09-15 06:34:51] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 06:35:04] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 06:35:38] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 06:37:17] USER: admin logged in from 99.251.100.100.
+[2025-09-15 06:37:17] USER: admin disconnected.
+[2025-09-15 09:49:23] CONNECTION: New connection from 47.161.204.70
+[2025-09-15 18:34:43] SYSTEM: Database setup complete.
+[2025-09-15 18:34:43] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 20:39:13] SECURITY: Existing SSH host key found.
+[2025-09-15 20:39:13] SYSTEM: Database setup complete.
+[2025-09-15 20:39:13] --- ATASCII Arcade Server Starting ---
+[2025-09-15 20:39:13] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 20:39:13] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 20:39:13] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 20:39:26] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 21:28:54] SECURITY: Existing SSH host key found.
+[2025-09-15 21:28:54] SYSTEM: Database setup complete.
+[2025-09-15 21:28:54] --- ATASCII Arcade Server Starting ---
+[2025-09-15 21:28:55] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 21:28:55] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 21:28:55] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 21:28:55] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 21:29:07] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 21:30:01] USER: admin logged in from 99.251.100.100.
+[2025-09-15 21:31:00] USER: admin disconnected.
+[2025-09-15 21:39:24] SECURITY: Existing SSH host key found.
+[2025-09-15 21:39:24] SYSTEM: Database setup complete.
+[2025-09-15 21:39:24] --- ATASCII Arcade Server Starting ---
+[2025-09-15 21:39:24] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 21:39:24] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 21:39:24] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 21:39:24] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 21:39:53] SECURITY: Existing SSH host key found.
+[2025-09-15 21:39:53] SYSTEM: Database setup complete.
+[2025-09-15 21:39:53] --- ATASCII Arcade Server Starting ---
+[2025-09-15 21:39:53] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 21:39:53] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 21:39:53] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 21:39:53] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 21:40:07] SECURITY: Existing SSH host key found.
+[2025-09-15 21:40:07] SYSTEM: Database setup complete.
+[2025-09-15 21:40:07] --- ATASCII Arcade Server Starting ---
+[2025-09-15 21:40:07] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 21:40:07] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 21:40:07] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 21:40:07] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 21:40:24] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 21:45:04] SECURITY: Existing SSH host key found.
+[2025-09-15 21:45:04] SYSTEM: Database setup complete.
+[2025-09-15 21:45:04] --- ATASCII Arcade Server Starting ---
+[2025-09-15 21:45:05] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 21:45:05] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 21:45:05] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 21:45:05] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 21:45:42] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 21:45:42] ERROR: FATAL ERROR in client handler for User-d97c: 'SSHServerConnection' object has no attribute 'is_closing'
+[2025-09-15 21:49:08] SECURITY: Existing SSH host key found.
+[2025-09-15 21:49:08] SYSTEM: Database setup complete.
+[2025-09-15 21:49:08] --- ATASCII Arcade Server Starting ---
+[2025-09-15 21:49:08] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 21:49:08] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 21:49:08] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 21:49:08] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 21:49:31] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 21:54:12] SECURITY: Existing SSH host key found.
+[2025-09-15 21:54:12] SYSTEM: Database setup complete.
+[2025-09-15 21:54:12] --- ATASCII Arcade Server Starting ---
+[2025-09-15 21:54:12] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 21:54:12] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 21:54:12] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 21:54:12] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 21:55:54] CONNECTION: New connection from 10.0.0.227
+[2025-09-15 21:55:58] CONNECTION: New connection from 205.210.31.108
+[2025-09-15 21:56:09] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 22:03:33] SECURITY: Existing SSH host key found.
+[2025-09-15 22:03:33] SYSTEM: Database setup complete.
+[2025-09-15 22:03:33] --- ATASCII Arcade Server Starting ---
+[2025-09-15 22:03:33] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 22:03:33] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 22:03:33] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 22:03:33] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 22:03:43] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 22:07:04] SECURITY: Existing SSH host key found.
+[2025-09-15 22:07:04] SYSTEM: Database setup complete.
+[2025-09-15 22:07:04] --- ATASCII Arcade Server Starting ---
+[2025-09-15 22:07:05] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 22:07:05] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 22:07:05] SSH serving on ('::', 2222, 0, 0)
+[2025-09-15 22:07:05] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 22:07:22] SECURITY: Existing SSH host key found.
+[2025-09-15 22:07:22] SYSTEM: Database setup complete.
+[2025-09-15 22:07:22] --- ATASCII Arcade Server Starting ---
+[2025-09-15 22:07:22] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 22:07:22] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 22:07:22] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 22:07:22] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 22:07:31] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 22:45:40] SECURITY: Existing SSH host key found.
+[2025-09-15 22:45:40] SYSTEM: Database setup complete.
+[2025-09-15 22:45:40] --- ATASCII Arcade Server Starting ---
+[2025-09-15 22:45:40] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 22:45:40] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 22:45:40] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 22:45:40] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 22:46:07] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 22:46:07] ERROR: FATAL ERROR in client handler for User-7d0a: bbs_print() got an unexpected keyword argument 'justify'
+[2025-09-15 22:46:10] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 22:46:10] ERROR: FATAL ERROR in client handler for User-2af5: bbs_print() got an unexpected keyword argument 'justify'
+[2025-09-15 22:53:56] SECURITY: Existing SSH host key found.
+[2025-09-15 22:53:56] SYSTEM: Database setup complete.
+[2025-09-15 22:53:56] --- ATASCII Arcade Server Starting ---
+[2025-09-15 22:53:57] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 22:53:57] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 22:53:57] SSH serving on ('::', 2222, 0, 0)
+[2025-09-15 22:53:57] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 22:54:09] SECURITY: Existing SSH host key found.
+[2025-09-15 22:54:09] SYSTEM: Database setup complete.
+[2025-09-15 22:54:09] --- ATASCII Arcade Server Starting ---
+[2025-09-15 22:54:10] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-15 22:54:10] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-15 22:54:10] SSH serving on ('0.0.0.0', 2222)
+[2025-09-15 22:54:10] IPC serving on ('127.0.0.1', 8888)
+[2025-09-15 22:54:25] CONNECTION: New connection from 99.251.100.100
+[2025-09-15 22:54:36] ERROR: FATAL ERROR in client handler for User-5d70: name 'prompt_for_password' is not defined
+[2025-09-15 22:54:46] CONNECTION: New connection from 10.0.0.227
+[2025-09-15 23:43:02] CONNECTION: New connection from 8.130.110.170
+[2025-09-15 23:43:56] CONNECTION: New connection from 8.130.110.170
+[2025-09-15 23:44:02] CONNECTION: New connection from 8.130.110.170
+[2025-09-16 02:42:41] SECURITY: Existing SSH host key found.
+[2025-09-16 02:42:41] SYSTEM: Database setup complete.
+[2025-09-16 02:42:41] --- ATASCII Arcade Server Starting ---
+[2025-09-16 02:42:41] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 02:42:41] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 02:42:41] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 02:42:41] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 02:42:54] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 02:46:54] SECURITY: Existing SSH host key found.
+[2025-09-16 02:46:54] SYSTEM: Database setup complete.
+[2025-09-16 02:46:54] --- ATASCII Arcade Server Starting ---
+[2025-09-16 02:46:55] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 02:46:55] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 02:46:55] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 02:46:55] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 02:47:04] SECURITY: Existing SSH host key found.
+[2025-09-16 02:47:04] SYSTEM: Database setup complete.
+[2025-09-16 02:47:04] --- ATASCII Arcade Server Starting ---
+[2025-09-16 02:47:05] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 02:47:05] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 02:47:05] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 02:47:05] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 02:47:24] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 02:47:53] USER: admin logged in from 99.251.100.100.
+[2025-09-16 02:48:03] USER: admin disconnected.
+[2025-09-16 02:53:34] SECURITY: Existing SSH host key found.
+[2025-09-16 02:53:34] SYSTEM: Database setup complete.
+[2025-09-16 02:53:34] --- ATASCII Arcade Server Starting ---
+[2025-09-16 02:53:57] SECURITY: Existing SSH host key found.
+[2025-09-16 02:53:57] SYSTEM: Database setup complete.
+[2025-09-16 02:53:57] --- ATASCII Arcade Server Starting ---
+[2025-09-16 02:54:48] SECURITY: Existing SSH host key found.
+[2025-09-16 02:54:48] SYSTEM: Database setup complete.
+[2025-09-16 02:54:48] --- ATASCII Arcade Server Starting ---
+[2025-09-16 02:54:48] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 02:54:48] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 02:54:48] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 02:54:48] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 02:55:29] SECURITY: Existing SSH host key found.
+[2025-09-16 02:55:29] SYSTEM: Database setup complete.
+[2025-09-16 02:55:29] --- ATASCII Arcade Server Starting ---
+[2025-09-16 02:55:29] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 02:55:29] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 02:55:29] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 02:55:29] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 02:55:37] SECURITY: Existing SSH host key found.
+[2025-09-16 02:55:37] SYSTEM: Database setup complete.
+[2025-09-16 02:55:37] --- ATASCII Arcade Server Starting ---
+[2025-09-16 02:55:37] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 02:55:37] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 02:55:37] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 02:55:37] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 02:55:54] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 02:56:23] USER: admin logged in from 99.251.100.100.
+[2025-09-16 02:57:11] USER: admin disconnected.
+[2025-09-16 02:57:18] CONNECTION: New connection from 10.0.0.227
+[2025-09-16 02:57:50] CONNECTION: New connection from 10.0.0.227
+[2025-09-16 02:58:03] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 02:58:44] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 02:59:05] USER: admin logged in from 99.251.100.100.
+[2025-09-16 03:01:56] SECURITY: Existing SSH host key found.
+[2025-09-16 03:01:56] SYSTEM: Database setup complete.
+[2025-09-16 03:01:56] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:01:57] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:01:57] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:01:57] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 03:01:57] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:02:06] SECURITY: Existing SSH host key found.
+[2025-09-16 03:02:06] SYSTEM: Database setup complete.
+[2025-09-16 03:02:06] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:02:07] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:02:07] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:02:07] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 03:02:07] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:02:17] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 03:09:07] SECURITY: Existing SSH host key found.
+[2025-09-16 03:09:07] SYSTEM: Database setup complete.
+[2025-09-16 03:09:07] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:09:07] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:09:07] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:09:07] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 03:09:07] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:09:18] SECURITY: Existing SSH host key found.
+[2025-09-16 03:09:18] SYSTEM: Database setup complete.
+[2025-09-16 03:09:18] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:09:19] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:09:19] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:09:19] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 03:09:19] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:09:31] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 03:09:52] CONNECTION: New connection from 10.0.0.227
+[2025-09-16 03:10:33] SECURITY: Existing SSH host key found.
+[2025-09-16 03:10:33] SYSTEM: Database setup complete.
+[2025-09-16 03:10:33] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:10:34] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:10:34] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:10:34] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 03:10:34] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:15:44] SECURITY: Existing SSH host key found.
+[2025-09-16 03:15:44] SYSTEM: Database setup complete.
+[2025-09-16 03:15:44] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:16:09] SECURITY: Existing SSH host key found.
+[2025-09-16 03:16:09] SYSTEM: Database setup complete.
+[2025-09-16 03:16:09] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:16:10] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:16:10] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:16:10] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 03:16:10] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:16:46] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 03:19:10] SECURITY: Existing SSH host key found.
+[2025-09-16 03:19:10] SYSTEM: Database setup complete.
+[2025-09-16 03:19:10] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:19:10] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:19:10] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:19:10] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 03:19:10] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:19:41] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 03:20:08] USER: admin logged in from 99.251.100.100.
+[2025-09-16 03:20:28] USER: admin disconnected.
+[2025-09-16 03:20:32] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 03:20:44] SYSTEM: New user 'russell' registered.
+[2025-09-16 03:21:00] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 03:21:31] USER: russell logged in from 99.251.100.100.
+[2025-09-16 03:21:47] USER: russell disconnected.
+[2025-09-16 03:21:54] CONNECTION: New connection from 10.0.0.227
+[2025-09-16 03:26:50] SECURITY: Existing SSH host key found.
+[2025-09-16 03:26:51] SYSTEM: Database setup complete.
+[2025-09-16 03:26:51] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:26:51] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:26:51] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:26:51] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 03:26:51] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:27:42] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 03:28:52] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 03:31:56] SECURITY: Existing SSH host key found.
+[2025-09-16 03:31:56] SYSTEM: Database setup complete.
+[2025-09-16 03:31:56] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:39:10] SECURITY: Existing SSH host key found.
+[2025-09-16 03:39:10] SYSTEM: Database setup complete.
+[2025-09-16 03:39:10] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:39:10] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:39:10] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:39:10] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 03:39:10] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:39:41] SECURITY: Existing SSH host key found.
+[2025-09-16 03:39:41] SYSTEM: Database setup complete.
+[2025-09-16 03:39:41] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:39:41] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:39:41] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:39:41] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 03:39:41] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:44:08] SECURITY: Existing SSH host key found.
+[2025-09-16 03:44:08] SYSTEM: Database setup complete.
+[2025-09-16 03:44:08] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:44:09] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:44:09] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:44:09] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 03:44:09] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:44:50] SECURITY: Existing SSH host key found.
+[2025-09-16 03:44:50] SYSTEM: Database setup complete.
+[2025-09-16 03:44:50] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:44:50] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:44:50] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:44:50] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 03:44:50] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:47:18] SECURITY: Existing SSH host key found.
+[2025-09-16 03:47:18] SYSTEM: Database setup complete.
+[2025-09-16 03:47:18] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:47:18] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:47:18] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:47:18] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 03:47:18] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:51:35] SECURITY: Existing SSH host key found.
+[2025-09-16 03:51:35] SYSTEM: Database setup complete.
+[2025-09-16 03:51:35] --- ATASCII Arcade Server Starting ---
+[2025-09-16 03:51:36] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 03:51:36] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 03:51:36] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 03:51:36] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 03:51:36] SSH serving on ('0.0.0.0', 5555)
+[2025-09-16 03:51:36] SSH serving on ('0.0.0.0', 9999)
+[2025-09-16 03:51:58] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 03:52:15] SYSTEM: New user 'atarigod' registered.
+[2025-09-16 03:52:33] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 03:53:16] USER: atarigod logged in from 99.251.100.100.
+[2025-09-16 03:57:14] USER: atarigod disconnected.
+[2025-09-16 04:00:16] CONNECTION: New connection from 37.60.141.158
+[2025-09-16 04:04:11] SECURITY: Existing SSH host key found.
+[2025-09-16 04:04:11] SYSTEM: Database setup complete.
+[2025-09-16 04:04:11] --- ATASCII Arcade Server Starting ---
+[2025-09-16 04:04:13] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 04:04:13] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 04:04:13] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 04:04:13] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 04:04:13] SSH serving on ('::', 5555, 0, 0)
+[2025-09-16 04:04:13] SSH serving on ('::', 9999, 0, 0)
+[2025-09-16 04:04:23] CONNECTION: New connection from 99.251.100.100
+[2025-09-16 04:07:40] CONNECTION: New connection from 45.140.17.26
+[2025-09-16 04:07:41] CONNECTION: New connection from 45.140.17.26
+[2025-09-16 11:14:38] SECURITY: Existing SSH host key found.
+[2025-09-16 11:14:38] SYSTEM: Database setup complete.
+[2025-09-16 11:14:38] --- ATASCII Arcade Server Starting ---
+[2025-09-16 11:15:13] SECURITY: Existing SSH host key found.
+[2025-09-16 11:15:13] SYSTEM: Database setup complete.
+[2025-09-16 11:15:13] --- ATASCII Arcade Server Starting ---
+[2025-09-16 11:15:55] CONNECTION: New SSH connection on port 2222 from 45.140.17.26 (Node: 1)
+[2025-09-16 11:16:04] SECURITY: Existing SSH host key found.
+[2025-09-16 11:16:04] SYSTEM: Database setup complete.
+[2025-09-16 11:16:04] --- ATASCII Arcade Server Starting ---
+[2025-09-16 11:17:19] SECURITY: Existing SSH host key found.
+[2025-09-16 11:17:19] SYSTEM: Database setup complete.
+[2025-09-16 11:17:19] --- ATASCII Arcade Server Starting ---
+[2025-09-16 11:17:20] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 11:17:20] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 11:17:20] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 11:17:20] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 11:17:20] SSH serving on ('::', 5555, 0, 0)
+[2025-09-16 11:17:20] SSH serving on ('::', 9999, 0, 0)
+[2025-09-16 11:17:33] CONNECTION: New Telnet connection on port 1983 from 10.0.0.227 (Node: 1)
+[2025-09-16 11:20:01] CONNECTION: New SSH connection on port 2222 from 51.158.205.203 (Node: 2)
+[2025-09-16 11:26:19] CONNECTION: New SSH connection on port 2222 from 51.158.205.203 (Node: 3)
+[2025-09-16 11:26:19] CONNECTION: New SSH connection on port 2222 from 51.158.205.203 (Node: 4)
+[2025-09-16 11:26:19] CONNECTION: New SSH connection on port 2222 from 51.158.205.203 (Node: 5)
+[2025-09-16 11:26:19] CONNECTION: New SSH connection on port 2222 from 51.158.205.203 (Node: 6)
+[2025-09-16 11:26:19] CONNECTION: New SSH connection on port 2222 from 51.158.205.203 (Node: 7)
+[2025-09-16 12:06:59] SECURITY: Existing SSH host key found.
+[2025-09-16 12:06:59] SYSTEM: Database setup complete.
+[2025-09-16 12:06:59] --- ATASCII Arcade Server Starting ---
+[2025-09-16 12:07:00] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 12:07:00] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 12:07:00] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 12:07:00] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 12:07:00] SSH serving on ('::', 5555, 0, 0)
+[2025-09-16 12:07:00] SSH serving on ('::', 9999, 0, 0)
+[2025-09-16 12:07:12] CONNECTION: New Telnet connection on port 1983 from 10.0.0.227 (Node: 1)
+[2025-09-16 12:08:19] SECURITY: Existing SSH host key found.
+[2025-09-16 12:08:19] SYSTEM: Database setup complete.
+[2025-09-16 12:08:19] --- ATASCII Arcade Server Starting ---
+[2025-09-16 12:08:20] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 12:08:20] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 12:08:20] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 12:08:20] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 12:08:20] SSH serving on ('::', 5555, 0, 0)
+[2025-09-16 12:08:20] SSH serving on ('::', 9999, 0, 0)
+[2025-09-16 12:08:40] CONNECTION: New Telnet connection on port 1983 from 10.0.0.227 (Node: 1)
+[2025-09-16 12:09:06] CONNECTION: New SSH connection on port 2222 from 10.0.0.227 (Node: 2)
+[2025-09-16 12:09:42] SECURITY: Existing SSH host key found.
+[2025-09-16 12:09:42] SYSTEM: Database setup complete.
+[2025-09-16 12:09:42] --- ATASCII Arcade Server Starting ---
+[2025-09-16 12:09:43] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 12:09:43] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 12:09:43] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 12:09:43] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 12:09:43] SSH serving on ('0.0.0.0', 5555)
+[2025-09-16 12:09:43] SSH serving on ('0.0.0.0', 9999)
+[2025-09-16 12:29:07] SECURITY: Existing SSH host key found.
+[2025-09-16 12:29:07] SYSTEM: Database setup complete.
+[2025-09-16 12:29:07] --- ATASCII Arcade Server Starting ---
+[2025-09-16 12:29:09] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 12:29:09] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 12:29:09] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 12:29:09] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 12:29:09] SSH serving on ('::', 5555, 0, 0)
+[2025-09-16 12:29:09] SSH serving on ('::', 9999, 0, 0)
+[2025-09-16 12:29:17] CONNECTION: New SSH connection on port 2222 from 10.0.0.227 (Node: 1)
+[2025-09-16 12:39:00] SECURITY: Existing SSH host key found.
+[2025-09-16 12:39:00] SYSTEM: Database setup complete.
+[2025-09-16 12:39:00] --- ATASCII Arcade Server Starting ---
+[2025-09-16 12:39:01] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 12:39:01] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 12:39:01] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 12:39:01] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 12:39:01] SSH serving on ('::', 5555, 0, 0)
+[2025-09-16 12:39:01] SSH serving on ('0.0.0.0', 9999)
+[2025-09-16 12:39:14] CONNECTION: New SSH connection on port 2222 from 10.0.0.227 (Node: 1)
+[2025-09-16 12:39:43] CONNECTION: New Telnet connection on port 1983 from 10.0.0.227 (Node: 2)
+[2025-09-16 12:41:06] CONNECTION: New SSH connection on port 2222 from 45.140.17.26 (Node: 3)
+[2025-09-16 12:41:07] CONNECTION: New SSH connection on port 2222 from 45.140.17.26 (Node: 4)
+[2025-09-16 12:42:52] SECURITY: Existing SSH host key found.
+[2025-09-16 12:42:52] SYSTEM: Database setup complete.
+[2025-09-16 12:42:52] --- ATASCII Arcade Server Starting ---
+[2025-09-16 12:42:53] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 12:42:53] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 12:42:53] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 12:42:53] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 12:42:53] SSH serving on ('0.0.0.0', 5555)
+[2025-09-16 12:42:53] SSH serving on ('::', 9999, 0, 0)
+[2025-09-16 12:43:04] CONNECTION: New Telnet connection on port 1983 from 10.0.0.227 (Node: 1)
+[2025-09-16 12:46:28] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 2)
+[2025-09-16 12:46:29] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 3)
+[2025-09-16 12:46:30] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 4)
+[2025-09-16 12:46:32] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 5)
+[2025-09-16 12:46:33] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 6)
+[2025-09-16 12:47:22] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 7)
+[2025-09-16 12:47:23] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 8)
+[2025-09-16 12:47:25] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 9)
+[2025-09-16 12:47:26] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 10)
+[2025-09-16 12:47:28] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 11)
+[2025-09-16 12:48:10] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 12)
+[2025-09-16 12:48:12] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 13)
+[2025-09-16 12:48:14] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 14)
+[2025-09-16 12:48:15] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 15)
+[2025-09-16 12:48:17] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 16)
+[2025-09-16 12:48:56] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 17)
+[2025-09-16 12:48:58] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 18)
+[2025-09-16 12:49:00] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 19)
+[2025-09-16 12:49:01] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 20)
+[2025-09-16 12:49:03] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 21)
+[2025-09-16 12:49:41] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 22)
+[2025-09-16 12:49:43] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 23)
+[2025-09-16 12:49:50] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 24)
+[2025-09-16 12:49:53] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 25)
+[2025-09-16 12:49:55] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 26)
+[2025-09-16 12:50:26] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 27)
+[2025-09-16 12:50:28] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 28)
+[2025-09-16 12:50:30] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 29)
+[2025-09-16 12:50:32] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 30)
+[2025-09-16 12:50:35] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 31)
+[2025-09-16 12:51:10] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 32)
+[2025-09-16 12:51:12] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 33)
+[2025-09-16 12:51:14] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 34)
+[2025-09-16 12:51:17] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 35)
+[2025-09-16 12:51:19] CONNECTION: New SSH connection on port 2222 from 45.135.232.92 (Node: 36)
+[2025-09-16 12:56:05] SECURITY: Existing SSH host key found.
+[2025-09-16 12:56:05] SYSTEM: Database setup complete.
+[2025-09-16 12:56:05] --- ATASCII Arcade Server Starting ---
+[2025-09-16 12:56:06] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 12:56:06] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 12:56:06] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 12:56:06] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 12:56:06] SSH serving on ('0.0.0.0', 5555)
+[2025-09-16 12:56:06] SSH serving on ('0.0.0.0', 9999)
+[2025-09-16 12:56:20] CONNECTION: New Telnet connection on port 1983 from 10.0.0.227 (Node: 1)
+[2025-09-16 12:57:41] CONNECTION: New SSH connection on port 2222 from 45.140.17.26 (Node: 2)
+[2025-09-16 12:57:41] CONNECTION: New SSH connection on port 2222 from 45.140.17.26 (Node: 3)
+[2025-09-16 13:10:56] SECURITY: Existing SSH host key found.
+[2025-09-16 13:10:56] SYSTEM: Database setup complete.
+[2025-09-16 13:10:56] --- ATASCII Arcade Server Starting ---
+[2025-09-16 13:10:57] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 13:10:57] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 13:10:57] SSH serving on ('0.0.0.0', 2222)
+[2025-09-16 13:10:57] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 13:10:57] SSH serving on ('::', 5555, 0, 0)
+[2025-09-16 13:10:57] SSH serving on ('::', 9999, 0, 0)
+[2025-09-16 13:11:13] CONNECTION: New Telnet connection on port 1983 from 10.0.0.227 (Node: 1)
+[2025-09-16 13:14:59] SECURITY: Existing SSH host key found.
+[2025-09-16 13:14:59] SYSTEM: Database setup complete.
+[2025-09-16 13:14:59] --- ATASCII Arcade Server Starting ---
+[2025-09-16 13:15:00] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-16 13:15:00] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-16 13:15:00] SSH serving on ('::', 2222, 0, 0)
+[2025-09-16 13:15:00] IPC serving on ('127.0.0.1', 8888)
+[2025-09-16 13:15:00] SSH serving on ('0.0.0.0', 5555)
+[2025-09-16 13:15:00] SSH serving on ('::', 9999, 0, 0)
+[2025-09-17 00:26:36] SECURITY: Existing SSH host key found.
+[2025-09-17 00:26:36] SYSTEM: Database setup complete.
+[2025-09-17 00:26:36] --- ATASCII Arcade Server Starting ---
+[2025-09-17 00:26:37] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 00:26:37] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 00:26:37] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 00:26:37] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 00:26:37] SSH serving on ('::', 5555, 0, 0)
+[2025-09-17 00:26:37] SSH serving on ('::', 9999, 0, 0)
+[2025-09-17 00:26:51] CONNECTION: New connection from 10.0.0.227
+[2025-09-17 00:27:32] USER: admin logged in from 10.0.0.227.
+[2025-09-17 00:28:28] USER: admin disconnected.
+[2025-09-17 00:30:16] CONNECTION: New connection from 10.0.0.227
+[2025-09-17 00:30:56] SYSTEM: New user 'russell' registered.
+[2025-09-17 00:31:50] CONNECTION: New connection from 37.60.141.158
+[2025-09-17 00:34:14] CONNECTION: New connection from 205.210.31.71
+[2025-09-17 00:34:14] CONNECTION: New connection from 205.210.31.71
+[2025-09-17 00:34:45] SECURITY: Existing SSH host key found.
+[2025-09-17 00:34:45] SYSTEM: Database setup complete.
+[2025-09-17 00:34:45] --- ATASCII Arcade Server Starting ---
+[2025-09-17 00:57:35] CONNECTION: New connection from 195.184.76.155
+[2025-09-17 00:57:35] CONNECTION: New connection from 195.184.76.74
+[2025-09-17 00:57:41] CONNECTION: New connection from 39.105.212.205
+[2025-09-17 01:02:06] CONNECTION: New connection from 216.180.246.157
+[2025-09-17 01:02:17] CONNECTION: New connection from 216.180.246.157
+[2025-09-17 01:02:20] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 01:02:34] CONNECTION: New connection from 216.180.246.157
+[2025-09-17 01:02:57] USER: admin logged in from 99.251.100.100.
+[2025-09-17 01:03:23] ERROR: Error in bbs_print for ('99.251.100.100', 50985): [WinError 10053] An established connection was aborted by the software in your host machine
+[2025-09-17 01:03:23] USER: admin disconnected.
+[2025-09-17 01:13:45] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 01:41:23] CONNECTION: New connection from 45.140.17.26
+[2025-09-17 01:41:23] CONNECTION: New connection from 45.140.17.26
+[2025-09-17 01:47:26] CONNECTION: New connection from 37.60.141.156
+[2025-09-17 02:16:05] CONNECTION: New connection from 64.227.41.39
+[2025-09-17 02:16:05] CONNECTION: New connection from 64.227.41.39
+[2025-09-17 02:16:05] CONNECTION: New connection from 64.227.41.39
+[2025-09-17 02:16:05] CONNECTION: New connection from 64.227.41.39
+[2025-09-17 02:16:06] CONNECTION: New connection from 64.227.41.39
+[2025-09-17 02:16:06] CONNECTION: New connection from 64.227.41.39
+[2025-09-17 02:26:25] CONNECTION: New connection from 37.60.141.158
+[2025-09-17 03:00:05] CONNECTION: New connection from 45.153.34.32
+[2025-09-17 03:05:43] CONNECTION: New connection from 45.140.17.26
+[2025-09-17 03:05:44] CONNECTION: New connection from 45.140.17.26
+[2025-09-17 03:08:06] CONNECTION: New connection from 51.158.205.203
+[2025-09-17 03:14:29] CONNECTION: New connection from 51.158.205.203
+[2025-09-17 03:14:29] CONNECTION: New connection from 51.158.205.203
+[2025-09-17 03:14:29] CONNECTION: New connection from 51.158.205.203
+[2025-09-17 03:14:29] CONNECTION: New connection from 51.158.205.203
+[2025-09-17 03:14:29] CONNECTION: New connection from 51.158.205.203
+[2025-09-17 03:23:30] CONNECTION: New connection from 45.156.129.123
+[2025-09-17 03:23:36] CONNECTION: New connection from 45.156.129.120
+[2025-09-17 03:36:18] CONNECTION: New connection from 45.142.193.123
+[2025-09-17 04:07:34] CONNECTION: New connection from 66.240.192.138
+[2025-09-17 04:07:35] CONNECTION: New connection from 66.240.192.138
+[2025-09-17 04:24:47] CONNECTION: New connection from 147.185.132.171
+[2025-09-17 04:47:08] CONNECTION: New connection from 37.60.141.158
+[2025-09-17 04:51:48] CONNECTION: New connection from 37.60.141.156
+[2025-09-17 04:53:20] CONNECTION: New connection from 91.196.152.224
+[2025-09-17 04:53:21] CONNECTION: New connection from 91.196.152.225
+[2025-09-17 05:25:37] CONNECTION: New connection from 45.156.87.156
+[2025-09-17 05:50:55] CONNECTION: New connection from 45.153.34.77
+[2025-09-17 05:54:18] CONNECTION: New connection from 110.177.177.116
+[2025-09-17 05:54:26] CONNECTION: New connection from 101.71.208.68
+[2025-09-17 05:54:27] CONNECTION: New connection from 122.96.28.245
+[2025-09-17 05:54:27] CONNECTION: New connection from 42.92.120.173
+[2025-09-17 05:54:38] CONNECTION: New connection from 58.212.237.166
+[2025-09-17 06:17:21] CONNECTION: New connection from 89.248.165.108
+[2025-09-17 06:17:22] CONNECTION: New connection from 89.248.165.108
+[2025-09-17 06:30:34] CONNECTION: New connection from 10.0.0.227
+[2025-09-17 06:30:47] USER: admin logged in from 10.0.0.227.
+[2025-09-17 06:32:12] USER: admin disconnected.
+[2025-09-17 06:34:01] SERVER CONTROL: Start command issued.
+[2025-09-17 06:34:01] SECURITY: Existing SSH host key found.
+[2025-09-17 06:34:01] SYSTEM: Database setup complete.
+[2025-09-17 06:34:01] --- ATASCII Arcade Server Starting ---
+[2025-09-17 06:34:03] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 06:34:03] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 06:34:03] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 06:34:03] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 06:34:03] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 06:34:03] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 06:35:25] SERVER CONTROL: Stop command issued.
+[2025-09-17 06:35:25] Servers shutting down.
+[2025-09-17 06:43:28] SERVER CONTROL: Start command issued.
+[2025-09-17 06:43:28] SECURITY: Existing SSH host key found.
+[2025-09-17 06:43:28] SYSTEM: Database setup complete.
+[2025-09-17 06:43:28] --- ATASCII Arcade Server Starting ---
+[2025-09-17 06:43:30] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 06:43:30] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 06:43:30] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 06:43:30] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 06:43:30] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 06:43:30] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 06:44:21] CONNECTION: New connection from 10.0.0.227
+[2025-09-17 06:44:41] USER: admin logged in from 10.0.0.227.
+[2025-09-17 06:44:57] COMMAND: admin in The Main Arcade executed: 'p'
+[2025-09-17 06:45:05] COMMAND: admin in The Main Arcade executed: 'w'
+[2025-09-17 06:45:27] COMMAND: admin in The Main Arcade executed: 'q'
+[2025-09-17 06:45:27] USER: admin disconnected.
+[2025-09-17 06:51:02] SERVER CONTROL: Start command issued.
+[2025-09-17 06:51:02] SECURITY: Existing SSH host key found.
+[2025-09-17 06:51:02] SYSTEM: Database setup complete.
+[2025-09-17 06:51:02] --- ATASCII Arcade Server Starting ---
+[2025-09-17 06:51:26] SERVER CONTROL: Start command issued.
+[2025-09-17 06:51:26] SECURITY: Existing SSH host key found.
+[2025-09-17 06:51:26] SYSTEM: Database setup complete.
+[2025-09-17 06:51:26] --- ATASCII Arcade Server Starting ---
+[2025-09-17 06:51:52] SERVER CONTROL: Start command issued.
+[2025-09-17 06:51:52] SECURITY: Existing SSH host key found.
+[2025-09-17 06:51:52] SYSTEM: Database setup complete.
+[2025-09-17 06:51:52] --- ATASCII Arcade Server Starting ---
+[2025-09-17 06:51:54] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 06:51:54] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 06:51:54] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 06:51:54] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 06:51:54] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 06:51:54] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 06:55:42] CONNECTION: New connection from 37.60.141.158
+[2025-09-17 07:27:04] CONNECTION: New connection from 65.49.1.152
+[2025-09-17 07:44:20] CONNECTION: New connection from 37.60.141.156
+[2025-09-17 07:48:59] CONNECTION: New connection from 176.65.134.15
+[2025-09-17 09:08:06] CONNECTION: New connection from 65.49.1.192
+[2025-09-17 09:28:30] CONNECTION: New connection from 66.132.153.122
+[2025-09-17 09:32:13] CONNECTION: New connection from 37.60.141.158
+[2025-09-17 10:15:38] CONNECTION: New connection from 182.121.167.25
+[2025-09-17 10:48:44] CONNECTION: New connection from 176.65.134.15
+[2025-09-17 10:58:27] CONNECTION: New connection from 14.225.19.28
+[2025-09-17 11:08:13] CONNECTION: New connection from 159.65.143.163
+[2025-09-17 11:25:28] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:00] CONNECTION: New connection from 37.60.141.158
+[2025-09-17 11:26:01] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:13] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:13] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:13] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:14] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:14] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:14] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:14] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:15] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:15] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:15] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:26:15] CONNECTION: New connection from 172.105.102.42
+[2025-09-17 11:58:00] SERVER CONTROL: Start command issued.
+[2025-09-17 11:58:00] SECURITY: Existing SSH host key found.
+[2025-09-17 11:58:00] SYSTEM: Database setup complete.
+[2025-09-17 11:58:00] --- ATASCII Arcade Server Starting ---
+[2025-09-17 11:58:02] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 11:58:02] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 11:58:02] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 11:58:02] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 11:58:02] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 11:58:02] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 13:27:52] SECURITY: Existing SSH host key found.
+[2025-09-17 13:27:52] SYSTEM: Database setup complete.
+[2025-09-17 13:27:52] --- ATASCII Arcade Server Starting ---
+[2025-09-17 13:27:54] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 13:27:54] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 13:27:54] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 13:27:54] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 13:27:54] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 13:27:54] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 13:30:42] SERVER CONTROL: Start command issued.
+[2025-09-17 13:30:42] SECURITY: Existing SSH host key found.
+[2025-09-17 13:30:42] SYSTEM: Database setup complete.
+[2025-09-17 13:30:42] --- ATASCII Arcade Server Starting ---
+[2025-09-17 13:30:44] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 13:30:44] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 13:30:44] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 13:30:44] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 13:30:44] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 13:30:44] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 13:31:38] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 13:32:05] USER: admin logged in from 99.251.100.100.
+[2025-09-17 13:32:11] COMMAND: admin in The Main Arcade executed: 's'
+[2025-09-17 13:32:22] COMMAND: admin in The Main Arcade executed: 's'
+[2025-09-17 13:32:35] ERROR: Error in bbs_print for ('99.251.100.100', 63426): [WinError 10053] An established connection was aborted by the software in your host machine
+[2025-09-17 13:32:35] USER: admin disconnected.
+[2025-09-17 14:07:48] SERVER CONTROL: Start command issued.
+[2025-09-17 14:07:48] SECURITY: Existing SSH host key found.
+[2025-09-17 14:07:48] SYSTEM: Database setup complete.
+[2025-09-17 14:07:48] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:07:49] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 14:07:49] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 14:07:49] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 14:07:49] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 14:07:49] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 14:07:49] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 14:08:29] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 14:14:39] SERVER CONTROL: Start command issued.
+[2025-09-17 14:14:39] SECURITY: Existing SSH host key found.
+[2025-09-17 14:14:39] SYSTEM: Database setup complete.
+[2025-09-17 14:14:39] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:14:40] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 14:14:40] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 14:14:40] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 14:14:40] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 14:14:40] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 14:14:40] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 14:14:54] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 14:23:28] CONNECTION: New connection from 52.146.88.130
+[2025-09-17 14:31:26] SERVER CONTROL: Start command issued.
+[2025-09-17 14:31:26] SECURITY: Existing SSH host key found.
+[2025-09-17 14:31:26] SYSTEM: Database setup complete.
+[2025-09-17 14:31:26] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:31:49] SERVER CONTROL: Start command issued.
+[2025-09-17 14:31:49] SECURITY: Existing SSH host key found.
+[2025-09-17 14:31:49] SYSTEM: Database setup complete.
+[2025-09-17 14:31:49] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:33:48] SERVER CONTROL: Start command issued.
+[2025-09-17 14:33:48] SECURITY: Existing SSH host key found.
+[2025-09-17 14:33:48] SYSTEM: Database setup complete.
+[2025-09-17 14:33:48] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:33:48] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 14:33:48] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 14:33:48] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 14:33:49] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 14:33:49] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 14:33:50] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 14:33:50] TelnetS serving on ('0.0.0.0', 992)
+[2025-09-17 14:35:48] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 14:36:23] SERVER CONTROL: Stop command issued.
+[2025-09-17 14:36:23] Servers shutting down.
+[2025-09-17 14:37:52] SERVER CONTROL: Start command issued.
+[2025-09-17 14:37:52] SECURITY: Existing SSH host key found.
+[2025-09-17 14:37:52] SYSTEM: Database setup complete.
+[2025-09-17 14:37:52] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:37:52] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 14:37:52] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 14:37:52] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 14:37:53] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 14:37:53] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 14:37:54] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 14:37:54] TelnetS serving on ('0.0.0.0', 992)
+[2025-09-17 14:40:00] CONNECTION: New connection from 45.153.34.35
+[2025-09-17 14:44:27] SERVER CONTROL: Start command issued.
+[2025-09-17 14:44:27] SECURITY: Existing SSH host key found.
+[2025-09-17 14:44:27] SYSTEM: Database setup complete.
+[2025-09-17 14:44:27] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:44:50] SERVER CONTROL: Start command issued.
+[2025-09-17 14:44:50] SECURITY: Existing SSH host key found.
+[2025-09-17 14:44:50] SYSTEM: Database setup complete.
+[2025-09-17 14:44:50] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:44:50] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 14:44:50] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 14:44:50] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 14:44:50] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 14:44:51] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 14:44:51] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 14:44:51] TelnetS serving on ('0.0.0.0', 992)
+[2025-09-17 14:45:12] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 14:45:36] USER: admin logged in from 99.251.100.100.
+[2025-09-17 14:45:42] COMMAND: admin in The Main Arcade executed: 's'
+[2025-09-17 14:45:48] COMMAND: admin in The Main Arcade executed: '.sysop'
+[2025-09-17 14:46:54] COMMAND: admin in The Main Arcade executed: 'q'
+[2025-09-17 14:46:54] USER: admin disconnected.
+[2025-09-17 14:46:57] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 14:47:36] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 14:48:40] SERVER CONTROL: Start command issued.
+[2025-09-17 14:48:40] SECURITY: Existing SSH host key found.
+[2025-09-17 14:48:40] SYSTEM: Database setup complete.
+[2025-09-17 14:48:40] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:48:40] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 14:48:40] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 14:48:40] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 14:48:41] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 14:48:41] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 14:48:42] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 14:48:42] TelnetS serving on ('0.0.0.0', 992)
+[2025-09-17 14:49:08] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 14:49:28] SERVER CONTROL: Start command issued.
+[2025-09-17 14:49:28] SECURITY: Existing SSH host key found.
+[2025-09-17 14:49:28] SYSTEM: Database setup complete.
+[2025-09-17 14:49:28] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:49:57] SERVER CONTROL: Start command issued.
+[2025-09-17 14:49:57] SECURITY: Existing SSH host key found.
+[2025-09-17 14:49:57] SYSTEM: Database setup complete.
+[2025-09-17 14:49:57] --- ATASCII Arcade Server Starting ---
+[2025-09-17 14:49:57] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 14:49:57] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 14:49:57] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 14:49:58] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 14:49:58] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 14:49:59] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 14:49:59] TelnetS serving on ('0.0.0.0', 992)
+[2025-09-17 14:50:15] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 14:50:31] USER: admin logged in from 99.251.100.100.
+[2025-09-17 14:50:40] COMMAND: admin in The Main Arcade executed: '.sysop'
+[2025-09-17 14:51:52] COMMAND: admin in The Main Arcade executed: 'q'
+[2025-09-17 14:51:52] USER: admin disconnected.
+[2025-09-17 14:51:57] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 15:01:38] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 15:02:33] SERVER CONTROL: Stop command issued.
+[2025-09-17 15:02:33] Servers shutting down.
+[2025-09-17 15:03:14] SERVER CONTROL: Start command issued.
+[2025-09-17 15:03:14] SECURITY: Existing SSH host key found.
+[2025-09-17 15:03:14] SYSTEM: Database setup complete.
+[2025-09-17 15:03:14] --- ATASCII Arcade Server Starting ---
+[2025-09-17 15:03:14] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 15:03:14] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 15:03:14] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 15:03:15] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 15:03:15] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 15:03:16] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 15:03:16] TelnetS serving on ('0.0.0.0', 992)
+[2025-09-17 15:03:33] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 15:03:51] USER: admin logged in from 99.251.100.100.
+[2025-09-17 15:04:00] COMMAND: admin in The Main Arcade executed: '.sysop'
+[2025-09-17 15:04:52] COMMAND: admin in The Main Arcade executed: 'q'
+[2025-09-17 15:04:52] USER: admin disconnected.
+[2025-09-17 15:04:55] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 15:05:44] USER: admin logged in from 99.251.100.100.
+[2025-09-17 15:06:10] COMMAND: admin in The Main Arcade executed: 'w'
+[2025-09-17 15:06:24] COMMAND: admin in The Main Arcade executed: 'o'
+[2025-09-17 15:08:32] COMMAND: admin in The Main Arcade executed: 'challenge cypher'
+[2025-09-17 15:08:32] GAME: Launching 'cypher' for admin
+[2025-09-17 15:08:32] ERROR: GAME: Critical error during 'cypher' session: read() called while another coroutine is already waiting for incoming data
+[2025-09-17 15:08:32] GAME: Session for 'cypher' has ended.
+[2025-09-17 15:09:00] COMMAND: admin in The Main Arcade executed: 'q'
+[2025-09-17 15:09:00] USER: admin disconnected.
+[2025-09-17 15:29:00] SERVER CONTROL: Stop command issued.
+[2025-09-17 15:29:00] Servers shutting down.
+[2025-09-17 15:29:36] SERVER CONTROL: Start command issued.
+[2025-09-17 15:29:36] SECURITY: Existing SSH host key found.
+[2025-09-17 15:29:36] SYSTEM: Database setup complete.
+[2025-09-17 15:29:36] --- ATASCII Arcade Server Starting ---
+[2025-09-17 15:29:36] Telnet serving on ('0.0.0.0', 1983)
+[2025-09-17 15:29:36] FujiNet serving on ('0.0.0.0', 6502)
+[2025-09-17 15:29:36] IPC serving on ('127.0.0.1', 8888)
+[2025-09-17 15:29:37] SSH serving on ('0.0.0.0', 2222)
+[2025-09-17 15:29:37] SSH serving on ('0.0.0.0', 5555)
+[2025-09-17 15:29:37] SSH serving on ('0.0.0.0', 9999)
+[2025-09-17 15:29:37] TelnetS serving on ('0.0.0.0', 992)
+[2025-09-17 15:29:42] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 15:31:48] CONNECTION: New connection from 99.251.100.100
+[2025-09-17 15:32:44] USER: admin logged in from 99.251.100.100.
+[2025-09-17 15:32:56] COMMAND: admin in The Main Arcade executed: 's'
+[2025-09-17 15:33:25] COMMAND: admin in The Main Arcade executed: 'g e'
+[2025-09-17 15:34:23] COMMAND: admin in The Mail Room executed: 'q'
+[2025-09-17 15:34:23] USER: admin disconnected.
+[2025-09-17 15:46:09] CONNECTION: New connection from 40.80.201.49
+[2025-09-17 15:46:19] CONNECTION: New connection from 40.80.201.49
+[2025-09-17 16:00:02] CONNECTION: New connection from 37.60.141.158
+[2025-09-17 16:07:20] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:35] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:36] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:38] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:41] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:43] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:44] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:47] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:49] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:52] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:54] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:55] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:07:59] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:02] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:03] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:04] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:05] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:06] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:09] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:11] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:12] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:15] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:17] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:21] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:23] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:25] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:26] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:26] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:29] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:31] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:33] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:37] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:40] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:42] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:43] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:45] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:48] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:49] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:50] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:53] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:55] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:08:57] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:00] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:02] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:04] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:07] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:07] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:10] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:11] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:14] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:18] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:21] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:24] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:27] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:31] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:33] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:34] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:36] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:37] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:38] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:41] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:44] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:47] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:50] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:52] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:56] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:59] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:09:59] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:10:02] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:10:04] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:10:07] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:10:08] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:10:10] CONNECTION: New connection from 47.117.187.215
+[2025-09-17 16:10:13] CONNECTION: New connection from 47.117.187.215
+[2025-12-06 01:13:18] SERVER CONTROL: Start command issued.
+[2025-12-06 01:13:18] SECURITY: Existing SSH host key found.
+[2025-12-06 01:13:18] SYSTEM: Database setup complete.
+[2025-12-06 01:13:18] --- ATASCII Arcade Server Starting ---
+[2025-12-06 01:13:18] Telnet serving on ('0.0.0.0', 1983)
+[2025-12-06 01:13:18] FujiNet serving on ('0.0.0.0', 6502)
+[2025-12-06 01:13:18] IPC serving on ('127.0.0.1', 8888)
+[2025-12-06 01:13:19] SSH serving on ('0.0.0.0', 2222)
+[2025-12-06 01:13:19] SSH serving on ('0.0.0.0', 5555)
+[2025-12-06 01:13:20] SSH serving on ('0.0.0.0', 9999)
+[2025-12-06 01:13:20] SECURITY: cert.pem or key.pem not found. TelnetS server not started.
+[2025-12-06 01:14:34] SERVER CONTROL: Start command issued.
+[2025-12-06 01:14:34] SECURITY: Existing SSH host key found.
+[2025-12-06 01:14:34] SYSTEM: Database setup complete.
+[2025-12-06 01:14:34] --- ATASCII Arcade Server Starting ---
+[2025-12-06 01:14:34] Telnet serving on ('0.0.0.0', 1983)
+[2025-12-06 01:14:34] FujiNet serving on ('0.0.0.0', 6502)
+[2025-12-06 01:14:34] IPC serving on ('127.0.0.1', 8888)
+[2025-12-06 01:14:34] SSH serving on ('0.0.0.0', 2222)
+[2025-12-06 01:14:35] SSH serving on ('0.0.0.0', 5555)
+[2025-12-06 01:14:35] SSH serving on ('0.0.0.0', 9999)
+[2025-12-06 01:14:35] TelnetS serving on ('0.0.0.0', 992)
+[2025-12-06 01:25:48] CONNECTION: New connection from 10.0.0.175
+[2025-12-06 01:26:03] SYSTEM: New user 'atari' registered.

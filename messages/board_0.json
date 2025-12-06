@@ -1,0 +1,7 @@
+{
+  "config": {
+    "board_name": "E-Mail",
+    "max_messages": 500
+  },
+  "messages": []
+}

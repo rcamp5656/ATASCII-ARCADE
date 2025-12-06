@@ -1,0 +1,517 @@
+{
+  "description": "ATARI / ASCII Table mapping decimal, hex, ASCII, ATASCII, and other values for the Atari 8-bit computer character set.",
+  "character_set": [
+    {
+      "dec": 0, "hex": "$00", "asc_mnemonic": "NUL", "atascii_value": 64, "international_value": 32, "charset_offset": 0,
+      "color_set": { "c0": 160, "c1": 128, "c2": null, "c3": null }
+    },
+    {
+      "dec": 1, "hex": "$01", "asc_mnemonic": "SOH", "atascii_value": 65, "international_value": 33, "charset_offset": 1,
+      "color_set": { "c0": 161, "c1": 129, "c2": null, "c3": null }
+    },
+    {
+      "dec": 2, "hex": "$02", "asc_mnemonic": "STX", "atascii_value": 66, "international_value": 34, "charset_offset": 2,
+      "color_set": { "c0": 162, "c1": 130, "c2": null, "c3": null }
+    },
+    {
+      "dec": 3, "hex": "$03", "asc_mnemonic": "ETX", "atascii_value": 67, "international_value": 35, "charset_offset": 3,
+      "color_set": { "c0": 163, "c1": 131, "c2": null, "c3": null }
+    },
+    {
+      "dec": 4, "hex": "$04", "asc_mnemonic": "EOT", "atascii_value": 68, "international_value": 36, "charset_offset": 4,
+      "color_set": { "c0": 164, "c1": 132, "c2": null, "c3": null }
+    },
+    {
+      "dec": 5, "hex": "$05", "asc_mnemonic": "ENQ", "atascii_value": 69, "international_value": 37, "charset_offset": 5,
+      "color_set": { "c0": 165, "c1": 133, "c2": null, "c3": null }
+    },
+    {
+      "dec": 6, "hex": "$06", "asc_mnemonic": "ACK", "atascii_value": 70, "international_value": 38, "charset_offset": 6,
+      "color_set": { "c0": 166, "c1": 134, "c2": null, "c3": null }
+    },
+    {
+      "dec": 7, "hex": "$07", "asc_mnemonic": "BEL", "atascii_value": 71, "international_value": 39, "charset_offset": 7,
+      "color_set": { "c0": 167, "c1": 135, "c2": null, "c3": null }
+    },
+    {
+      "dec": 8, "hex": "$08", "asc_mnemonic": "BS", "atascii_value": 72, "international_value": 40, "charset_offset": 8,
+      "color_set": { "c0": 168, "c1": 136, "c2": null, "c3": null }
+    },
+    {
+      "dec": 9, "hex": "$09", "asc_mnemonic": "HAT", "atascii_value": 73, "international_value": 41, "charset_offset": 9,
+      "color_set": { "c0": 169, "c1": 137, "c2": null, "c3": null }
+    },
+    {
+      "dec": 10, "hex": "$0A", "asc_mnemonic": "LF", "atascii_value": 74, "international_value": 42, "charset_offset": 10,
+      "color_set": { "c0": 170, "c1": 138, "c2": null, "c3": null }
+    },
+    {
+      "dec": 11, "hex": "$0B", "asc_mnemonic": "VT", "atascii_value": 75, "international_value": 43, "charset_offset": 11,
+      "color_set": { "c0": 171, "c1": 139, "c2": null, "c3": null }
+    },
+    {
+      "dec": 12, "hex": "$0C", "asc_mnemonic": "FF", "atascii_value": 76, "international_value": 44, "charset_offset": 12,
+      "color_set": { "c0": 172, "c1": 140, "c2": null, "c3": null }
+    },
+    {
+      "dec": 13, "hex": "$0D", "asc_mnemonic": "CR", "atascii_value": 77, "international_value": 45, "charset_offset": 13,
+      "color_set": { "c0": 173, "c1": 141, "c2": null, "c3": null }
+    },
+    {
+      "dec": 14, "hex": "$0E", "asc_mnemonic": "SO", "atascii_value": 78, "international_value": 46, "charset_offset": 14,
+      "color_set": { "c0": 174, "c1": 142, "c2": null, "c3": null }
+    },
+    {
+      "dec": 15, "hex": "$0F", "asc_mnemonic": "SI", "atascii_value": 79, "international_value": 47, "charset_offset": 15,
+      "color_set": { "c0": 175, "c1": 143, "c2": null, "c3": null }
+    },
+    {
+      "dec": 16, "hex": "$10", "asc_mnemonic": "DLE", "atascii_value": 80, "international_value": 48, "charset_offset": 16,
+      "color_set": { "c0": 176, "c1": 144, "c2": null, "c3": null }
+    },
+    {
+      "dec": 17, "hex": "$11", "asc_mnemonic": "DC1", "atascii_value": 81, "international_value": 49, "charset_offset": 17,
+      "color_set": { "c0": 177, "c1": 145, "c2": null, "c3": null }
+    },
+    {
+      "dec": 18, "hex": "$12", "asc_mnemonic": "DC2", "atascii_value": 82, "international_value": 50, "charset_offset": 18,
+      "color_set": { "c0": 178, "c1": 146, "c2": null, "c3": null }
+    },
+    {
+      "dec": 19, "hex": "$13", "asc_mnemonic": "DC3", "atascii_value": 83, "international_value": 51, "charset_offset": 19,
+      "color_set": { "c0": 179, "c1": 147, "c2": null, "c3": null }
+    },
+    {
+      "dec": 20, "hex": "$14", "asc_mnemonic": "DC4", "atascii_value": 84, "international_value": 52, "charset_offset": 20,
+      "color_set": { "c0": 180, "c1": 148, "c2": null, "c3": null }
+    },
+    {
+      "dec": 21, "hex": "$15", "asc_mnemonic": "NAK", "atascii_value": 85, "international_value": 53, "charset_offset": 21,
+      "color_set": { "c0": 181, "c1": 149, "c2": null, "c3": null }
+    },
+    {
+      "dec": 22, "hex": "$16", "asc_mnemonic": "SYN", "atascii_value": 86, "international_value": 54, "charset_offset": 22,
+      "color_set": { "c0": 182, "c1": 150, "c2": null, "c3": null }
+    },
+    {
+      "dec": 23, "hex": "$17", "asc_mnemonic": "ETB", "atascii_value": 87, "international_value": 55, "charset_offset": 23,
+      "color_set": { "c0": 183, "c1": 151, "c2": null, "c3": null }
+    },
+    {
+      "dec": 24, "hex": "$18", "asc_mnemonic": "CAN", "atascii_value": 88, "international_value": 56, "charset_offset": 24,
+      "color_set": { "c0": 184, "c1": 152, "c2": null, "c3": null }
+    },
+    {
+      "dec": 25, "hex": "$19", "asc_mnemonic": "EM", "atascii_value": 89, "international_value": 57, "charset_offset": 25,
+      "color_set": { "c0": 185, "c1": 153, "c2": null, "c3": null }
+    },
+    {
+      "dec": 26, "hex": "$1A", "asc_mnemonic": "SUB", "atascii_value": 90, "international_value": 58, "charset_offset": 26,
+      "color_set": { "c0": 186, "c1": 154, "c2": null, "c3": null }
+    },
+    {
+      "dec": 27, "hex": "$1B", "asc_mnemonic": "ESC", "atascii_value": 91, "international_value": 59, "charset_offset": 27,
+      "color_set": { "c0": 187, "c1": null, "c2": null, "c3": null }
+    },
+    {
+      "dec": 28, "hex": "$1C", "asc_mnemonic": "FS", "atascii_value": 92, "international_value": 60, "charset_offset": 28,
+      "color_set": { "c0": 188, "c1": 156, "c2": null, "c3": null }
+    },
+    {
+      "dec": 29, "hex": "$1D", "asc_mnemonic": "GS", "atascii_value": 93, "international_value": 61, "charset_offset": 29,
+      "color_set": { "c0": 189, "c1": 157, "c2": null, "c3": null }
+    },
+    {
+      "dec": 30, "hex": "$1E", "asc_mnemonic": "RS", "atascii_value": 94, "international_value": 62, "charset_offset": 30,
+      "color_set": { "c0": 190, "c1": 158, "c2": null, "c3": null }
+    },
+    {
+      "dec": 31, "hex": "$1F", "asc_mnemonic": "US", "atascii_value": 95, "international_value": 63, "charset_offset": 31,
+      "color_set": { "c0": 191, "c1": 159, "c2": null, "c3": null }
+    },
+    {
+      "dec": 32, "hex": "$20", "asc_mnemonic": " ", "atascii_value": " ", "international_value": "0", "charset_offset": 0,
+      "color_set": { "c0": 160, "c1": 128, "c2": null, "c3": null }
+    },
+    {
+      "dec": 33, "hex": "$21", "asc_mnemonic": "!", "atascii_value": "!", "international_value": "!", "charset_offset": 1,
+      "color_set": { "c0": 161, "c1": 129, "c2": null, "c3": null }
+    },
+    {
+      "dec": 34, "hex": "$22", "asc_mnemonic": "\"", "atascii_value": "\"", "international_value": "\"", "charset_offset": 2,
+      "color_set": { "c0": 162, "c1": 130, "c2": null, "c3": null }
+    },
+    {
+      "dec": 35, "hex": "$23", "asc_mnemonic": "#", "atascii_value": "#", "international_value": "#", "charset_offset": 3,
+      "color_set": { "c0": 163, "c1": 131, "c2": null, "c3": null }
+    },
+    {
+      "dec": 36, "hex": "$24", "asc_mnemonic": "$", "atascii_value": "$", "international_value": "$", "charset_offset": 4,
+      "color_set": { "c0": 164, "c1": 132, "c2": null, "c3": null }
+    },
+    {
+      "dec": 37, "hex": "$25", "asc_mnemonic": "%", "atascii_value": "%", "international_value": "%", "charset_offset": 5,
+      "color_set": { "c0": 165, "c1": 133, "c2": null, "c3": null }
+    },
+    {
+      "dec": 38, "hex": "$26", "asc_mnemonic": "&", "atascii_value": "&", "international_value": "&", "charset_offset": 6,
+      "color_set": { "c0": 166, "c1": 134, "c2": null, "c3": null }
+    },
+    {
+      "dec": 39, "hex": "$27", "asc_mnemonic": "'", "atascii_value": "'", "international_value": "'", "charset_offset": 7,
+      "color_set": { "c0": 167, "c1": 135, "c2": null, "c3": null }
+    },
+    {
+      "dec": 40, "hex": "$28", "asc_mnemonic": "(", "atascii_value": "(", "international_value": "(", "charset_offset": 8,
+      "color_set": { "c0": 168, "c1": 136, "c2": null, "c3": null }
+    },
+    {
+      "dec": 41, "hex": "$29", "asc_mnemonic": ")", "atascii_value": ")", "international_value": ")", "charset_offset": 9,
+      "color_set": { "c0": 169, "c1": 137, "c2": null, "c3": null }
+    },
+    {
+      "dec": 42, "hex": "$2A", "asc_mnemonic": "*", "atascii_value": "*", "international_value": "*", "charset_offset": 10,
+      "color_set": { "c0": 170, "c1": 138, "c2": null, "c3": null }
+    },
+    {
+      "dec": 43, "hex": "$2B", "asc_mnemonic": "+", "atascii_value": "+", "international_value": "+", "charset_offset": 11,
+      "color_set": { "c0": 171, "c1": 139, "c2": null, "c3": null }
+    },
+    {
+      "dec": 44, "hex": "$2C", "asc_mnemonic": ",", "atascii_value": ",", "international_value": ",", "charset_offset": 12,
+      "color_set": { "c0": 172, "c1": 140, "c2": null, "c3": null }
+    },
+    {
+      "dec": 45, "hex": "$2D", "asc_mnemonic": "-", "atascii_value": "-", "international_value": "-", "charset_offset": 13,
+      "color_set": { "c0": 173, "c1": 141, "c2": null, "c3": null }
+    },
+    {
+      "dec": 46, "hex": "$2E", "asc_mnemonic": ".", "atascii_value": ".", "international_value": ".", "charset_offset": 14,
+      "color_set": { "c0": 174, "c1": 142, "c2": null, "c3": null }
+    },
+    {
+      "dec": 47, "hex": "$2F", "asc_mnemonic": "/", "atascii_value": "/", "international_value": "/", "charset_offset": 15,
+      "color_set": { "c0": 175, "c1": 143, "c2": null, "c3": null }
+    },
+    {
+      "dec": 48, "hex": "$30", "asc_mnemonic": "0", "atascii_value": "0", "international_value": "0", "charset_offset": 16,
+      "color_set": { "c0": 176, "c1": 144, "c2": null, "c3": null }
+    },
+    {
+      "dec": 49, "hex": "$31", "asc_mnemonic": "1", "atascii_value": "1", "international_value": "1", "charset_offset": 17,
+      "color_set": { "c0": 177, "c1": 145, "c2": null, "c3": null }
+    },
+    {
+      "dec": 50, "hex": "$32", "asc_mnemonic": "2", "atascii_value": "2", "international_value": "2", "charset_offset": 18,
+      "color_set": { "c0": 178, "c1": 146, "c2": null, "c3": null }
+    },
+    {
+      "dec": 51, "hex": "$33", "asc_mnemonic": "3", "atascii_value": "3", "international_value": "3", "charset_offset": 19,
+      "color_set": { "c0": 179, "c1": 147, "c2": null, "c3": null }
+    },
+    {
+      "dec": 52, "hex": "$34", "asc_mnemonic": "4", "atascii_value": "4", "international_value": "4", "charset_offset": 20,
+      "color_set": { "c0": 180, "c1": 148, "c2": null, "c3": null }
+    },
+    {
+      "dec": 53, "hex": "$35", "asc_mnemonic": "5", "atascii_value": "5", "international_value": "5", "charset_offset": 21,
+      "color_set": { "c0": 181, "c1": 149, "c2": null, "c3": null }
+    },
+    {
+      "dec": 54, "hex": "$36", "asc_mnemonic": "6", "atascii_value": "6", "international_value": "6", "charset_offset": 22,
+      "color_set": { "c0": 182, "c1": 150, "c2": null, "c3": null }
+    },
+    {
+      "dec": 55, "hex": "$37", "asc_mnemonic": "7", "atascii_value": "7", "international_value": "7", "charset_offset": 23,
+      "color_set": { "c0": 183, "c1": 151, "c2": null, "c3": null }
+    },
+    {
+      "dec": 56, "hex": "$38", "asc_mnemonic": "8", "atascii_value": "8", "international_value": "8", "charset_offset": 24,
+      "color_set": { "c0": 184, "c1": 152, "c2": null, "c3": null }
+    },
+    {
+      "dec": 57, "hex": "$39", "asc_mnemonic": "9", "atascii_value": "9", "international_value": "9", "charset_offset": 25,
+      "color_set": { "c0": 185, "c1": 153, "c2": null, "c3": null }
+    },
+    {
+      "dec": 58, "hex": "$3A", "asc_mnemonic": ":", "atascii_value": ":", "international_value": ":", "charset_offset": 26,
+      "color_set": { "c0": 186, "c1": 154, "c2": null, "c3": null }
+    },
+    {
+      "dec": 59, "hex": "$3B", "asc_mnemonic": ";", "atascii_value": ";", "international_value": ";", "charset_offset": 27,
+      "color_set": { "c0": 187, "c1": null, "c2": null, "c3": null }
+    },
+    {
+      "dec": 60, "hex": "$3C", "asc_mnemonic": "<", "atascii_value": "<", "international_value": "<", "charset_offset": 28,
+      "color_set": { "c0": 188, "c1": 156, "c2": null, "c3": null }
+    },
+    {
+      "dec": 61, "hex": "$3D", "asc_mnemonic": "=", "atascii_value": "=", "international_value": "=", "charset_offset": 29,
+      "color_set": { "c0": 189, "c1": 157, "c2": null, "c3": null }
+    },
+    {
+      "dec": 62, "hex": "$3E", "asc_mnemonic": ">", "atascii_value": ">", "international_value": ">", "charset_offset": 30,
+      "color_set": { "c0": 190, "c1": 158, "c2": null, "c3": null }
+    },
+    {
+      "dec": 63, "hex": "$3F", "asc_mnemonic": "?", "atascii_value": "?", "international_value": "?", "charset_offset": 31,
+      "color_set": { "c0": 191, "c1": 159, "c2": null, "c3": null }
+    },
+    {
+      "dec": 64, "hex": "$40", "asc_mnemonic": "@", "atascii_value": "@", "international_value": "@", "charset_offset": 32,
+      "color_set": { "c0": 64, "c1": 96, "c2": 192, "c3": 160 }
+    },
+    {
+      "dec": 65, "hex": "$41", "asc_mnemonic": "A", "atascii_value": "A", "international_value": "A", "charset_offset": 33,
+      "color_set": { "c0": 65, "c1": 97, "c2": 193, "c3": 161 }
+    },
+    {
+      "dec": 66, "hex": "$42", "asc_mnemonic": "B", "atascii_value": "B", "international_value": "B", "charset_offset": 34,
+      "color_set": { "c0": 66, "c1": 98, "c2": 194, "c3": 162 }
+    },
+    {
+      "dec": 67, "hex": "$43", "asc_mnemonic": "C", "atascii_value": "C", "international_value": "C", "charset_offset": 35,
+      "color_set": { "c0": 67, "c1": 99, "c2": 195, "c3": 163 }
+    },
+    {
+      "dec": 68, "hex": "$44", "asc_mnemonic": "D", "atascii_value": "D", "international_value": "D", "charset_offset": 36,
+      "color_set": { "c0": 68, "c1": 100, "c2": 196, "c3": 164 }
+    },
+    {
+      "dec": 69, "hex": "$45", "asc_mnemonic": "E", "atascii_value": "E", "international_value": "E", "charset_offset": 37,
+      "color_set": { "c0": 69, "c1": 101, "c2": 197, "c3": 165 }
+    },
+    {
+      "dec": 70, "hex": "$46", "asc_mnemonic": "F", "atascii_value": "F", "international_value": "F", "charset_offset": 38,
+      "color_set": { "c0": 70, "c1": 102, "c2": 198, "c3": 166 }
+    },
+    {
+      "dec": 71, "hex": "$47", "asc_mnemonic": "G", "atascii_value": "G", "international_value": "G", "charset_offset": 39,
+      "color_set": { "c0": 71, "c1": 103, "c2": 199, "c3": 167 }
+    },
+    {
+      "dec": 72, "hex": "$48", "asc_mnemonic": "H", "atascii_value": "H", "international_value": "H", "charset_offset": 40,
+      "color_set": { "c0": 72, "c1": 104, "c2": 200, "c3": 168 }
+    },
+    {
+      "dec": 73, "hex": "$49", "asc_mnemonic": "I", "atascii_value": "I", "international_value": "I", "charset_offset": 41,
+      "color_set": { "c0": 73, "c1": 105, "c2": 201, "c3": 169 }
+    },
+    {
+      "dec": 74, "hex": "$4A", "asc_mnemonic": "J", "atascii_value": "J", "international_value": "J", "charset_offset": 42,
+      "color_set": { "c0": 74, "c1": 106, "c2": 202, "c3": 170 }
+    },
+    {
+      "dec": 75, "hex": "$4B", "asc_mnemonic": "K", "atascii_value": "K", "international_value": "K", "charset_offset": 43,
+      "color_set": { "c0": 75, "c1": 107, "c2": 203, "c3": 171 }
+    },
+    {
+      "dec": 76, "hex": "$4C", "asc_mnemonic": "L", "atascii_value": "L", "international_value": "L", "charset_offset": 44,
+      "color_set": { "c0": 76, "c1": 108, "c2": 204, "c3": 172 }
+    },
+    {
+      "dec": 77, "hex": "$4D", "asc_mnemonic": "M", "atascii_value": "M", "international_value": "M", "charset_offset": 45,
+      "color_set": { "c0": 77, "c1": 109, "c2": 205, "c3": 173 }
+    },
+    {
+      "dec": 78, "hex": "$4E", "asc_mnemonic": "N", "atascii_value": "N", "international_value": "N", "charset_offset": 46,
+      "color_set": { "c0": 78, "c1": 110, "c2": 206, "c3": 174 }
+    },
+    {
+      "dec": 79, "hex": "$4F", "asc_mnemonic": "O", "atascii_value": "O", "international_value": "O", "charset_offset": 47,
+      "color_set": { "c0": 79, "c1": 111, "c2": 207, "c3": 175 }
+    },
+    {
+      "dec": 80, "hex": "$50", "asc_mnemonic": "P", "atascii_value": "P", "international_value": "P", "charset_offset": 48,
+      "color_set": { "c0": 80, "c1": 112, "c2": 208, "c3": 176 }
+    },
+    {
+      "dec": 81, "hex": "$51", "asc_mnemonic": "Q", "atascii_value": "Q", "international_value": "Q", "charset_offset": 49,
+      "color_set": { "c0": 81, "c1": 113, "c2": 209, "c3": 177 }
+    },
+    {
+      "dec": 82, "hex": "$52", "asc_mnemonic": "R", "atascii_value": "R", "international_value": "R", "charset_offset": 50,
+      "color_set": { "c0": 82, "c1": 114, "c2": 210, "c3": 178 }
+    },
+    {
+      "dec": 83, "hex": "$53", "asc_mnemonic": "S", "atascii_value": "S", "international_value": "S", "charset_offset": 51,
+      "color_set": { "c0": 83, "c1": 115, "c2": 211, "c3": 179 }
+    },
+    {
+      "dec": 84, "hex": "$54", "asc_mnemonic": "T", "atascii_value": "T", "international_value": "T", "charset_offset": 52,
+      "color_set": { "c0": 84, "c1": 116, "c2": 212, "c3": 180 }
+    },
+    {
+      "dec": 85, "hex": "$55", "asc_mnemonic": "U", "atascii_value": "U", "international_value": "U", "charset_offset": 53,
+      "color_set": { "c0": 85, "c1": 117, "c2": 213, "c3": 181 }
+    },
+    {
+      "dec": 86, "hex": "$56", "asc_mnemonic": "V", "atascii_value": "V", "international_value": "V", "charset_offset": 54,
+      "color_set": { "c0": 86, "c1": 118, "c2": 214, "c3": 182 }
+    },
+    {
+      "dec": 87, "hex": "$57", "asc_mnemonic": "W", "atascii_value": "W", "international_value": "W", "charset_offset": 55,
+      "color_set": { "c0": 87, "c1": 119, "c2": 215, "c3": 183 }
+    },
+    {
+      "dec": 88, "hex": "$58", "asc_mnemonic": "X", "atascii_value": "X", "international_value": "X", "charset_offset": 56,
+      "color_set": { "c0": 88, "c1": 120, "c2": 216, "c3": 184 }
+    },
+    {
+      "dec": 89, "hex": "$59", "asc_mnemonic": "Y", "atascii_value": "Y", "international_value": "Y", "charset_offset": 57,
+      "color_set": { "c0": 89, "c1": 121, "c2": 217, "c3": 185 }
+    },
+    {
+      "dec": 90, "hex": "$5A", "asc_mnemonic": "Z", "atascii_value": "Z", "international_value": "Z", "charset_offset": 58,
+      "color_set": { "c0": 90, "c1": 122, "c2": 218, "c3": 186 }
+    },
+    {
+      "dec": 91, "hex": "$5B", "asc_mnemonic": "[", "atascii_value": "[", "international_value": "[", "charset_offset": 59,
+      "color_set": { "c0": 91, "c1": 123, "c2": 219, "c3": 187 }
+    },
+    {
+      "dec": 92, "hex": "$5C", "asc_mnemonic": "\\", "atascii_value": "\\", "international_value": "\\", "charset_offset": 60,
+      "color_set": { "c0": 92, "c1": 124, "c2": 220, "c3": 188 }
+    },
+    {
+      "dec": 93, "hex": "$5D", "asc_mnemonic": "]", "atascii_value": "]", "international_value": "]", "charset_offset": 61,
+      "color_set": { "c0": 93, "c1": null, "c2": 221, "c3": 189 }
+    },
+    {
+      "dec": 94, "hex": "$5E", "asc_mnemonic": "^", "atascii_value": "^", "international_value": "^", "charset_offset": 62,
+      "color_set": { "c0": 94, "c1": 126, "c2": 222, "c3": 190 }
+    },
+    {
+      "dec": 95, "hex": "$5F", "asc_mnemonic": "_", "atascii_value": "_", "international_value": "_", "charset_offset": 63,
+      "color_set": { "c0": 95, "c1": 127, "c2": 223, "c3": 191 }
+    },
+    {
+      "dec": 96, "hex": "$60", "asc_mnemonic": "`", "atascii_value": "`", "international_value": 96, "charset_offset": 64,
+      "color_set": { "c0": 96, "c1": 192, "c2": 160, "c3": null }
+    },
+    {
+      "dec": 97, "hex": "$61", "asc_mnemonic": "a", "atascii_value": "a", "international_value": "a", "charset_offset": 65,
+      "color_set": { "c0": 97, "c1": 193, "c2": 161, "c3": null }
+    },
+    {
+      "dec": 98, "hex": "$62", "asc_mnemonic": "b", "atascii_value": "b", "international_value": "b", "charset_offset": 66,
+      "color_set": { "c0": 98, "c1": 194, "c2": 162, "c3": null }
+    },
+    {
+      "dec": 99, "hex": "$63", "asc_mnemonic": "c", "atascii_value": "c", "international_value": "c", "charset_offset": 67,
+      "color_set": { "c0": 99, "c1": 195, "c2": 163, "c3": null }
+    },
+    {
+      "dec": 100, "hex": "$64", "asc_mnemonic": "d", "atascii_value": "d", "international_value": "d", "charset_offset": 68,
+      "color_set": { "c0": 100, "c1": 196, "c2": 164, "c3": null }
+    },
+    {
+      "dec": 101, "hex": "$65", "asc_mnemonic": "e", "atascii_value": "e", "international_value": "e", "charset_offset": 69,
+      "color_set": { "c0": 101, "c1": 197, "c2": 165, "c3": null }
+    },
+    {
+      "dec": 102, "hex": "$66", "asc_mnemonic": "f", "atascii_value": "f", "international_value": "f", "charset_offset": 70,
+      "color_set": { "c0": 102, "c1": 198, "c2": 166, "c3": null }
+    },
+    {
+      "dec": 103, "hex": "$67", "asc_mnemonic": "g", "atascii_value": "g", "international_value": "g", "charset_offset": 71,
+      "color_set": { "c0": 103, "c1": 199, "c2": 167, "c3": null }
+    },
+    {
+      "dec": 104, "hex": "$68", "asc_mnemonic": "h", "atascii_value": "h", "international_value": "h", "charset_offset": 72,
+      "color_set": { "c0": 104, "c1": 200, "c2": 168, "c3": null }
+    },
+    {
+      "dec": 105, "hex": "$69", "asc_mnemonic": "i", "atascii_value": "i", "international_value": "i", "charset_offset": 73,
+      "color_set": { "c0": 105, "c1": 201, "c2": 169, "c3": null }
+    },
+    {
+      "dec": 106, "hex": "$6A", "asc_mnemonic": "j", "atascii_value": "j", "international_value": "j", "charset_offset": 74,
+      "color_set": { "c0": 106, "c1": 202, "c2": 170, "c3": null }
+    },
+    {
+      "dec": 107, "hex": "$6B", "asc_mnemonic": "k", "atascii_value": "k", "international_value": "k", "charset_offset": 75,
+      "color_set": { "c0": 107, "c1": 203, "c2": 171, "c3": null }
+    },
+    {
+      "dec": 108, "hex": "$6C", "asc_mnemonic": "l", "atascii_value": "l", "international_value": "l", "charset_offset": 76,
+      "color_set": { "c0": 108, "c1": 204, "c2": 172, "c3": null }
+    },
+    {
+      "dec": 109, "hex": "$6D", "asc_mnemonic": "m", "atascii_value": "m", "international_value": "m", "charset_offset": 77,
+      "color_set": { "c0": 109, "c1": 205, "c2": 173, "c3": null }
+    },
+    {
+      "dec": 110, "hex": "$6E", "asc_mnemonic": "n", "atascii_value": "n", "international_value": "n", "charset_offset": 78,
+      "color_set": { "c0": 110, "c1": 206, "c2": 174, "c3": null }
+    },
+    {
+      "dec": 111, "hex": "$6F", "asc_mnemonic": "o", "atascii_value": "o", "international_value": "o", "charset_offset": 79,
+      "color_set": { "c0": 111, "c1": 207, "c2": 175, "c3": null }
+    },
+    {
+      "dec": 112, "hex": "$70", "asc_mnemonic": "p", "atascii_value": "p", "international_value": "p", "charset_offset": 80,
+      "color_set": { "c0": 112, "c1": 208, "c2": 176, "c3": null }
+    },
+    {
+      "dec": 113, "hex": "$71", "asc_mnemonic": "q", "atascii_value": "q", "international_value": "q", "charset_offset": 81,
+      "color_set": { "c0": 113, "c1": 209, "c2": 177, "c3": null }
+    },
+    {
+      "dec": 114, "hex": "$72", "asc_mnemonic": "r", "atascii_value": "r", "international_value": "r", "charset_offset": 82,
+      "color_set": { "c0": 114, "c1": 210, "c2": 178, "c3": null }
+    },
+    {
+      "dec": 115, "hex": "$73", "asc_mnemonic": "s", "atascii_value": "s", "international_value": "s", "charset_offset": 83,
+      "color_set": { "c0": 115, "c1": 211, "c2": 179, "c3": null }
+    },
+    {
+      "dec": 116, "hex": "$74", "asc_mnemonic": "t", "atascii_value": "t", "international_value": "t", "charset_offset": 84,
+      "color_set": { "c0": 116, "c1": 212, "c2": 180, "c3": null }
+    },
+    {
+      "dec": 117, "hex": "$75", "asc_mnemonic": "u", "atascii_value": "u", "international_value": "u", "charset_offset": 85,
+      "color_set": { "c0": 117, "c1": 213, "c2": 181, "c3": null }
+    },
+    {
+      "dec": 118, "hex": "$76", "asc_mnemonic": "v", "atascii_value": "v", "international_value": "v", "charset_offset": 86,
+      "color_set": { "c0": 118, "c1": 214, "c2": 182, "c3": null }
+    },
+    {
+      "dec": 119, "hex": "$77", "asc_mnemonic": "w", "atascii_value": "w", "international_value": "w", "charset_offset": 87,
+      "color_set": { "c0": 119, "c1": 215, "c2": 183, "c3": null }
+    },
+    {
+      "dec": 120, "hex": "$78", "asc_mnemonic": "x", "atascii_value": "x", "international_value": "x", "charset_offset": 88,
+      "color_set": { "c0": 120, "c1": 216, "c2": 184, "c3": null }
+    },
+    {
+      "dec": 121, "hex": "$79", "asc_mnemonic": "y", "atascii_value": "y", "international_value": "y", "charset_offset": 89,
+      "color_set": { "c0": 121, "c1": 217, "c2": 185, "c3": null }
+    },
+    {
+      "dec": 122, "hex": "$7A", "asc_mnemonic": "z", "atascii_value": "z", "international_value": "z", "charset_offset": 90,
+      "color_set": { "c0": 122, "c1": 218, "c2": 186, "c3": null }
+    },
+    {
+      "dec": 123, "hex": "$7B", "asc_mnemonic": "{", "atascii_value": "{", "international_value": "{", "charset_offset": 91,
+      "color_set": { "c0": 123, "c1": 219, "c2": 187, "c3": null }
+    },
+    {
+      "dec": 124, "hex": "$7C", "asc_mnemonic": "|", "atascii_value": "|", "international_value": "|", "charset_offset": 92,
+      "color_set": { "c0": 124, "c1": 220, "c2": 188, "c3": null }
+    },
+    {
+      "dec": 125, "hex": "$7D", "asc_mnemonic": "}", "atascii_value": "}", "international_value": "}", "charset_offset": 93,
+      "color_set": { "c0": 125, "c1": 221, "c2": 189, "c3": null }
+    },
+    {
+      "dec": 126, "hex": "$7E", "asc_mnemonic": "~", "atascii_value": "~", "international_value": "~", "charset_offset": 94,
+      "color_set": { "c0": 126, "c1": 222, "c2": 190, "c3": null }
+    },
+    {
+      "dec": 127, "hex": "$7F", "asc_mnemonic": "DEL", "atascii_value": 127, "international_value": 95, "charset_offset": 95,
+      "color_set": { "c0": 127, "c1": 223, "c2": 191, "c3": null }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+The Ultimate Atari 8-Bit BBS - The Complete Guide
+
+Welcome! This guide explains how to set up, manage, and use The Ultimate Atari 8-Bit BBS. The system is a hybrid server, designed to be accessed by both modern terminal clients (like SyncTERM) and real Atari 8-bit computers connecting via a FujiNet device.
+
+This guide is split into three parts:
+
+For the SysOp: How to set up and run the BBS.
+
+For the User: How to connect to the BBS.
+
+BBS Usage: A quick guide for first-time users.
+
+For the SysOp (System Operator)
+This section covers everything you need to get your BBS up and running.
+
+1. The Files
+Your BBS system consists of these core files:
+
+atari_bbs.py: The main BBS server. It runs the Telnet and SSH services, manages the database, and handles all user sessions.
+
+fujinet_gateway.py: A small helper program. It acts as a bridge, allowing a real Atari to connect to the main BBS server.
+
+CONNECT.BAS: An Atari BASIC program for your users. It allows them to easily connect to your BBS from their real Atari hardware via the FujiNet gateway.
+
+2. Initial Setup
+Follow these steps once to prepare your BBS server.
+
+A. Install Required Libraries
+
+On the computer that will run the main BBS server (atari_bbs.py), open a terminal and install the asyncssh library:
+
+Bash
+
+python -m pip install asyncssh
+B. Generate the SSH Server Key
+
+In the same directory where you've saved the scripts, run this command once to create the ssh_host_key file:
+
+Bash
+
+ssh-keygen -t rsa -f ssh_host_key
+When asked for a passphrase, simply press Enter twice to leave it blank.
+
+C. Customize Your BBS
+
+Open the atari_bbs.py script in a text editor.
+
+At the top of the file is the CONFIG dictionary. You can change any of these values, such as the bbs_name, telnet_port, ssh_port, or the lists of message_bases and upload_categories.
+
+3. Running the BBS
+The system requires two components to be running to support all user types.
+
+A. Start the Main BBS Server
+
+In a terminal on your main server PC, navigate to the BBS directory and run the main script:
+
+Bash
+
+python atari_bbs.py
+The server will start, create the bbs.sqlite database file if it's missing, and begin listening for both Telnet and SSH connections. This terminal window must be left open.
+
+B. Start the FujiNet Gateway (for real Atari users)
+
+On a PC on the same local network as a real Atari, run the gateway script:
+
+Bash
+
+python fujinet_gateway.py
+This simple server will now listen for a connection from the Atari. This terminal window must also be left open for as long as you want to support real Atari connections.
+
+4. Optional Custom Screen Files
+You can create custom ATASCII art screens for your welcome screen and menus. To do this, create plain text files with the .bbs extension (e.g., welcome.bbs).
+
+welcome.bbs: If this file exists in your BBS directory, it will be displayed to users after they successfully log in.
+
+main.bbs: If this file exists, it will be displayed as the main menu, overriding the default built-in menu.
+
+You can create these files with any text editor or a dedicated ATASCII screen design tool.
+
+5. Administration
+This version of the BBS has no built-in SysOp commands. To manage your BBS (e.g., delete a user, edit a file description), you will need to directly edit the database.
+
+Download a free graphical tool like DB Browser for SQLite.
+
+Use this tool to open your bbs.sqlite file.
+
+From here, you can manually browse the users, files, and messages tables and make any necessary changes.
+
+For the User (Connecting to the BBS)
+This section explains how to connect to the BBS.
+
+Connecting with a Modern Client (SyncTERM)
+This is the recommended method for PC users.
+
+Download and install SyncTERM.
+
+Open SyncTERM and press Insert to create a new BBS entry.
+
+Enter the Name of the BBS: The Ultimate Atari 8-Bit BBS.
+
+Set the Connection Type to either Telnet or SSH.
+
+Enter the server's Address (its IP address) and the appropriate Port (e.g., 1983 for Telnet, 2222 for SSH).
+
+Crucially, go to the Font setting and change it to "Atari (ATASCII)". This is required for the graphics and menus to display correctly.
+
+Save the entry and press Enter to connect.
+
+Connecting with a Real Atari and FujiNet
+This method allows a real Atari 8-bit computer to connect.
+
+Get the Dialer Program: The SysOp will provide you with the CONNECT.BAS file. You need to transfer this file to your Atari (e.g., via a FujiNet TNFS server or an .atr disk image).
+
+Configure the Dialer: Load CONNECT.BAS into Atari BASIC. You must edit line 60 to change the IP address to the local IP of the PC running the fujinet_gateway.py script.
+
+Basic
+
+60 IP$="192.168.1.100"  <-- CHANGE THIS
+Save the program after making your change.
+
+Run and Connect: RUN the CONNECT.BAS program. It will present you with a menu to connect. The connection path will be:
+
+Real Atari <--> FujiNet <--> (Local Telnet) <--> Gateway PC <--> (Network Telnet) <--> Main BBS Server
+
+Using the BBS
+Registration: The first time you connect (via the Telnet port), you will be prompted to register a new account.
+
+Menus & Navigation: The BBS uses inverse video ATASCII menus. Use the single-letter commands shown in parentheses (e.g., 'M' for Message Bases) followed by the Return key to navigate.
+
+File Transfers: The BBS file section is a placeholder. In a full implementation, it would use the ZMODEM protocol, and your terminal program would automatically handle the transfer process.
